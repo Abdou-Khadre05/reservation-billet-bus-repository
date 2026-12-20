@@ -10,10 +10,10 @@ Pour tester les différentes fonctionnalités de l'application, voici les compte
 
 Identifiant : admin
 
-Mot de passe : Admin123
+Mot de passe : admin123
 
 2. Agent
 
 Identifiant : agent
 
-Mot de passe : Agent123
+Mot de passe : agent123
